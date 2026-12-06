@@ -1,1 +1,1 @@
-{"version":"0.8.0.1","date":"2026-12-06","url":"https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe","sha256":"9db079fac52cc2dcdabedc24447ff64244995568e578c5ebefa4fa3cd8e206b6","notes":"Ключи ТСД с датой «обновления до»; столбец «Обновления до» в списке ТСД"}
+{"version":"0.8.0.2","date":"2026-12-06","url":"https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe","sha256":"7844768c7ee5f65acc36f8d1a8351c2b28633ec658b8879e89985f7fb01c41dc","notes":"Ключ, введённый в панели, сразу виден в списке с пометкой «ждёт связи с ТСД»"}
