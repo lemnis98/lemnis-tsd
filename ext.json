@@ -1,1 +1,1 @@
-{"version":"0.8.0.2","date":"2026-12-06","url":"https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe","sha256":"7844768c7ee5f65acc36f8d1a8351c2b28633ec658b8879e89985f7fb01c41dc","notes":"Ключ, введённый в панели, сразу виден в списке с пометкой «ждёт связи с ТСД»"}
+{"version":"0.8.0.3","date":"2026-12-06","url":"https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe","sha256":"3aba56204d8f18ba8685bb5c41d9be6760e6cc7ebf4080dfe6e53fe7f76f8689","notes":"Товар с ТСД создаётся и в базе, где ещё нет ни одного штрихкода"}
