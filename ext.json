@@ -1,6 +1,1 @@
-{
-  "version": "0.7.0.2",
-  "url": "https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe",
-  "sha256": "70ae9e057105cdd4d2075ee2944d2c2577d649fd44d53d09a3add052e3168bfd",
-  "notes": "Лицензии ТСД с подписью ECDSA"
-}
+{"version":"0.8.0.1","date":"2026-12-06","url":"https://github.com/lemnis98/lemnis-tsd/raw/main/lmn-tsd.cfe","sha256":"9db079fac52cc2dcdabedc24447ff64244995568e578c5ebefa4fa3cd8e206b6","notes":"Ключи ТСД с датой «обновления до»; столбец «Обновления до» в списке ТСД"}
